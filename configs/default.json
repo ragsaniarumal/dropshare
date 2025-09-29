@@ -1,0 +1,6 @@
+{
+  "database_path": "data/dropshare.db",
+  "storage_root": "data/storage",
+  "chunk_size_bytes": 1048576,
+  "parallel_uploads": 4
+}
