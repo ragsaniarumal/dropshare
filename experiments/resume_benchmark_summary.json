@@ -1,0 +1,23 @@
+{
+  "benchmark_type": "controlled local resumable-transfer correctness benchmark",
+  "file_size_bytes": 33554432,
+  "chunk_size_bytes": 1048576,
+  "total_chunks": 32,
+  "first_phase_uploaded_chunks": 23,
+  "first_phase_uploaded_bytes": 24117248,
+  "missing_chunks_after_disconnect": 9,
+  "resume_uploaded_bytes": 9437184,
+  "naive_restart_uploaded_bytes": 33554432,
+  "bytes_avoided_on_resume": 24117248,
+  "fraction_of_restart_bytes_avoided": 0.71875,
+  "final_sha256_matches_source": true,
+  "second_identical_upload_missing_chunks": 0,
+  "second_identical_upload_network_bytes_required": 0,
+  "second_identical_upload_completed": true,
+  "corrupted_chunk_rejected": true,
+  "chunk_store": {
+    "chunks": 32,
+    "bytes": 33554432
+  },
+  "scope_note": "The benchmark runs against the real SQLite metadata layer and content-addressed filesystem store, but calls the storage service directly rather than measuring internet throughput. It validates resume, integrity and deduplication semantics."
+}
