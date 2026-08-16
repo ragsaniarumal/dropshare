@@ -1,4 +1,4 @@
-# DropShare
+# DropShare - Resumable Large-File Transfer System
 
 **Resumable large-file transfer with chunk integrity and content deduplication**
 
